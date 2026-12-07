@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Установка cookie student</title>
+
+  <script>
+    var d = new Date();
+    d.setTime(d.getTime() + 7 * 24 * 60 * 60 * 1000);
+    document.cookie = "student=Sokolova; expires=" + d.toUTCString() +
+                      "; path=/wwwtest/25ip1b/sokolova/";
+  </script>
+</head>
+<body>
+  <h1>Cookie установлено</h1>
+  <p>Имя: student, значение: Sokolova, срок хранения: 7 суток.</p>
+  <script>
+    document.write("<p>Текущие cookies: " + document.cookie + "</p>");
+  </script>
+</body>
+</html>
